@@ -1,0 +1,187 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kebijakan Privasi — Agama Islam</title>
+  <style>
+    :root {
+      --bg: #f4f7f5;
+      --surface: #ffffff;
+      --primary: #0b3d2e;
+      --accent: #b88b2a;
+      --text: #1c2824;
+      --muted: #52635d;
+      --border: #d9e4df;
+      --code-bg: #eef4f1;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .header {
+      background: linear-gradient(135deg, #062e20 0%, #0f4c38 100%);
+      color: #ffffff;
+      padding: 40px 20px 36px;
+      text-align: center;
+      border-bottom: 4px solid var(--accent);
+    }
+    .header h1 {
+      margin: 0 0 8px;
+      font-size: 1.85rem;
+      letter-spacing: -0.02em;
+    }
+    .header p {
+      margin: 0;
+      color: #d6e6df;
+      font-size: 0.95rem;
+    }
+    .container {
+      max-width: 780px;
+      margin: -20px auto 48px;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 28px 32px;
+      box-shadow: 0 8px 24px rgba(6, 46, 32, 0.06);
+    }
+    .intro {
+      margin-top: 0;
+      font-size: 1rem;
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 1.15rem;
+      color: var(--primary);
+      border-left: 3px solid var(--accent);
+      padding-left: 10px;
+    }
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    code {
+      background: var(--code-bg);
+      color: var(--primary);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.88em;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    .contact-box {
+      margin-top: 10px;
+      padding: 14px 16px;
+      background: #f8fbf9;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .contact-box a {
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .contact-box a:hover {
+      text-decoration: underline;
+    }
+    .summary {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+    .summary h2 {
+      margin-top: 0;
+    }
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 18px;
+    }
+    @media (max-width: 600px) {
+      .card { padding: 20px 18px 24px; }
+      .header h1 { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <h1>Kebijakan Privasi — Agama Islam</h1>
+    <p>Terakhir diperbarui: 30 Desember 2026</p>
+  </header>
+
+  <main class="container">
+    <article class="card">
+      <p class="intro">
+        Aplikasi <strong>Agama Islam</strong> menghormati privasi pengguna. Kebijakan ini menjelaskan data apa saja yang diakses oleh aplikasi dan bagaimana data tersebut digunakan.
+      </p>
+
+      <h2>1. Data Lokasi (GPS)</h2>
+      <ul>
+        <li>Aplikasi meminta izin <code>ACCESS_FINE_LOCATION</code> dan <code>ACCESS_COARSE_LOCATION</code> <strong>hanya</strong> untuk menghitung jadwal shalat sesuai posisi Anda dan menentukan arah kiblat.</li>
+        <li>Koordinat lokasi dan nama kota/kecamatan disimpan <strong>secara lokal di perangkat Anda</strong> menggunakan Android DataStore.</li>
+        <li>Kami <strong>tidak</strong> mengirimkan, menjual, atau melacak lokasi Anda ke server pihak ketiga untuk keperluan iklan.</li>
+      </ul>
+
+      <h2>2. Notifikasi, Alarm &amp; Getar</h2>
+      <ul>
+        <li>Aplikasi menggunakan izin <code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>RECEIVE_BOOT_COMPLETED</code>, dan <code>VIBRATE</code> untuk mengirimkan pengingat waktu shalat tepat waktu dan menjadwalkan ulang alarm setelah perangkat dinyalakan ulang.</li>
+      </ul>
+
+      <h2>3. Foto Profil &amp; Gambar Latar Widget</h2>
+      <ul>
+        <li>Jika Anda memilih foto profil, gambar motif widget sendiri, atau file audio notifikasi kustom dari perangkat Anda, file tersebut disimpan <strong>hanya secara lokal di penyimpanan internal aplikasi</strong> dan tidak diunggah ke server mana pun.</li>
+      </ul>
+
+      <h2>4. Koneksi Internet &amp; Konten Pihak Ketiga</h2>
+      <p>Aplikasi menggunakan izin <code>INTERNET</code> untuk memuat konten Islami secara online, seperti:</p>
+      <ul>
+        <li>Halaman mushaf Al-Qur'an dan audio murottal</li>
+        <li>Data Hadits dari API publik</li>
+        <li>Daftar video kajian/kisah Islami yang diputar melalui pemutar resmi YouTube</li>
+      </ul>
+      <p>Layanan pihak ketiga yang diakses (seperti YouTube atau CDN publik) tunduk pada kebijakan privasi masing-masing penyedia.</p>
+
+      <h2>5. Penyimpanan &amp; Penghapusan Data</h2>
+      <ul>
+        <li>Semua pengaturan aplikasi, bookmark, preferensi tampilan widget, dan hitungan tasbih disimpan secara lokal di perangkat Anda.</li>
+        <li>Anda dapat menghapus seluruh data aplikasi kapan saja melalui <strong>Pengaturan HP → Aplikasi → Agama Islam → Hapus Data</strong> atau dengan mencopot pemasangan aplikasi.</li>
+      </ul>
+
+      <h2>6. Privasi Anak</h2>
+      <p>Aplikasi ini dirancang untuk semua kalangan (umum / 3+) dan tidak secara sengaja mengumpulkan informasi pribadi sensitif dari anak-anak.</p>
+
+      <h2>7. Hubungi Kami</h2>
+      <div class="contact-box">
+        Jika Anda memiliki pertanyaan mengenai Kebijakan Privasi ini, silakan hubungi pengembang aplikasi <strong>Agama Islam</strong> melalui email:
+        <br />
+        <a href="mailto:fiannur1605@gmail.com">fiannur1605@gmail.com</a>
+        <br />
+        <small>Atau melalui kontak yang tercantum pada halaman toko aplikasi (App Market dan Google Play Store).</small>
+      </div>
+
+      <section class="summary">
+        <h2>English Summary</h2>
+        <p>
+          <strong>Agama Islam</strong> accesses device location (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>) solely to compute accurate prayer times and Qibla direction, and stores all preferences, optional profile photos, custom widget backgrounds, bookmarks, and tasbih counts <strong>locally on the device</strong>. Notifications, exact alarms, and vibration are used solely for prayer time reminders. Internet access is used to fetch Qur'an pages, murottal audio, public hadith APIs, and embedded YouTube videos. We do not sell personal data or track users for advertising. Users may delete all local data anytime via device App Settings or by uninstalling the app.
+        </p>
+        <p><strong>Contact:</strong> <a href="mailto:fiannur1605@gmail.com" style="color: var(--primary);">fiannur1605@gmail.com</a></p>
+      </section>
+    </article>
+
+    <div class="footer">&copy; 2026 Agama Islam App</div>
+  </main>
+</body>
+</html>
